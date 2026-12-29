@@ -1,0 +1,25 @@
+# Shell I/O redirections and filters
+
+- `0-hello_world`: Print Hello, World.
+- `1-confused_smiley`: Display the confused smiley.
+- `2-hellofile`: Display the passwd file.
+- `3-twofiles`: Display passwd and hosts.
+- `4-lastlines`: Print the last ten lines of passwd.
+- `5-firstlines`: Print the first ten lines of passwd.
+- `6-third_line`: Print the third line of iacta.
+- `7-file`: Create the precisely named file containing Best School.
+- `8-cwd_state`: Save a long directory listing.
+- `9-duplicate_last_line`: Append the last line of iacta.
+- `10-no_more_js`: Delete JavaScript files recursively.
+- `11-directories`: Count subdirectories.
+- `12-newest_files`: List the ten newest entries.
+- `13-unique`: Print words occurring once, sorted.
+- `14-findthatword`: Print passwd lines containing root.
+- `15-countthatword`: Count passwd lines containing bin.
+- `16-whatsnext`: Print root matches and three following lines.
+- `17-hidethisword`: Exclude lines containing bin.
+- `18-letteronly`: Print SSH configuration lines beginning with a letter.
+- `19-AZ`: Replace A and c with Z and e.
+- `20-hiago`: Remove both forms of the letter C.
+- `21-reverse`: Reverse each input line.
+- `22-users_and_homes`: Display usernames and home directories sorted by user.
